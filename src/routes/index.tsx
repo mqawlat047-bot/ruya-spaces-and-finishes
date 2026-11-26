@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { Phone, MessageCircle, Menu, X, CheckCircle2, Sparkles } from "lucide-react";
-import { ABOUT_PAIR, HERO_PAIR, PHONE, TEL, WHATSAPP, gallery, paints, reasons, services } from "@/data/site";
+import { ABOUT_PAIR, HERO_PAIR, PHONE, TEL, WHATSAPP, foam, gallery, paints, reasons, services } from "@/data/site";
 import { Crossfade } from "@/components/Crossfade";
 
 const TITLE = "الرؤية للديكورات والدهانات والتشطيب | ديكور ودهانات وتشطيب وترميم";
@@ -25,7 +25,7 @@ export const Route = createFileRoute("/")({
 
 const nav = [
   ["الرئيسية", "#home"], ["خدماتنا", "#services"], ["من نحن", "#about"],
-  ["معرض الأعمال", "#gallery"], ["الدهانات", "#paints"], ["لماذا نحن", "#why"], ["تواصل معنا", "#contact"],
+  ["معرض الأعمال", "#gallery"], ["الدهانات", "#paints"], ["الفوم الجدري", "#foam"], ["لماذا نحن", "#why"], ["تواصل معنا", "#contact"],
 ] as const;
 
 const quoteLink = `${WHATSAPP}?text=${encodeURIComponent("السلام عليكم، أرغب في طلب عرض سعر من الرؤية للديكورات والدهانات والتشطيب")}`;
@@ -169,6 +169,23 @@ function Index() {
                   </div>
                 </article>
               ))}
+            </div>
+          </div>
+        </section>
+
+        <section id="foam" className="py-20 md:py-28">
+          <div className="container mx-auto px-4">
+            <Heading kicker="ديكورات جدارية بارزة" title="الفوم الجدري" />
+            <div className="mx-auto grid max-w-5xl items-center gap-10 lg:grid-cols-2">
+              <div className="reveal overflow-hidden rounded-xl shadow-elegant ring-1 ring-gold/40">
+                <Crossfade pair={foam.pair} alt={foam.title} className="aspect-[3/4]" />
+              </div>
+              <div className="reveal">
+                <h3 className="text-2xl font-bold text-primary md:text-3xl">{foam.title}</h3>
+                <div className="mt-4 h-0.5 w-16 bg-gradient-gold" />
+                <p className="mt-6 text-lg leading-loose text-muted-foreground">{foam.desc}</p>
+                <div className="mt-8"><GoldBtn href={quoteLink} external>اطلب عرض سعر</GoldBtn></div>
+              </div>
             </div>
           </div>
         </section>

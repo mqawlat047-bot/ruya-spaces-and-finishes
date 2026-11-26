@@ -16,6 +16,9 @@ import p3 from "@/assets/paint/paint_room_taupe.jpg.asset.json";
 import p4 from "@/assets/paint/paint_wall_caramel.jpg.asset.json";
 import p5 from "@/assets/paint/paint_lounge_bone.jpg.asset.json";
 import p6 from "@/assets/paint/paint_panel_cream.jpg.asset.json";
+// صور الفوم الجدري (نقوش جدارية ثلاثية الأبعاد)
+import f1 from "@/assets/foam/foam_relief_horse.jpg.asset.json";
+import f2 from "@/assets/foam/foam_relief_horses.jpg.asset.json";
 
 export const photos = [a, b, c, d, e, f, g, h, i, j].map((x) => x.url);
 const p = (x: number, y: number): [string, string] => [photos[x]!, photos[y]!];
@@ -56,6 +59,13 @@ export const paints = [
     pair: [p5.url, p6.url] as [string, string],
   },
 ];
+
+// قسم "الفوم الجدري": لوحتان تتبدلان بنفس حركة التلاشي
+export const foam = {
+  title: "لوحات الفوم الجدري ثلاثية الأبعاد",
+  desc: "نقوش جدارية منفذة من الفوم الجدري بحواف نظيفة ومقاسات مخصصة للمكان، مع إمكانية إضافة إضاءة مخفية تبرز عمق النقش. تناسب المجالس والصالات والمداخل الرئيسية.",
+  pair: [f1.url, f2.url] as [string, string],
+};
 
 export const reasons = [
   "الاهتمام بجودة التنفيذ",
