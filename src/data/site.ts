@@ -12,10 +12,13 @@ import j from "@/assets/work/decor_w437.jpg.asset.json";
 // صور الدهانات الحقيقية
 import p1 from "@/assets/paint/paint_walls_offwhite.jpg.asset.json";
 import p2 from "@/assets/paint/paint_hall_cream.jpg.asset.json";
-import p3 from "@/assets/paint/paint_room_taupe.jpg.asset.json";
 import p4 from "@/assets/paint/paint_wall_caramel.jpg.asset.json";
 import p5 from "@/assets/paint/paint_lounge_bone.jpg.asset.json";
-import p6 from "@/assets/paint/paint_panel_cream.jpg.asset.json";
+// صور أعمال إضافية (ديكور ودهانات)
+import d1 from "@/assets/decor2/decor_tv_wall.jpg.asset.json";
+import d2 from "@/assets/decor2/decor_hall_panels.jpg.asset.json";
+import d3 from "@/assets/decor2/decor_partition.jpg.asset.json";
+import d4 from "@/assets/decor2/decor_elevator.jpg.asset.json";
 // صور الفوم الجدري (نقوش جدارية ثلاثية الأبعاد)
 import f1 from "@/assets/foam/foam_relief_horse.jpg.asset.json";
 import f2 from "@/assets/foam/foam_relief_horses.jpg.asset.json";
@@ -51,12 +54,26 @@ export const paints = [
   {
     title: "الدهانات الديكورية والألوان المميزة",
     desc: "ألوان ديكورية وتأثيرات خاصة تمنح الجدار شخصية واضحة، من الدرجات الترابية الدافئة إلى اللمسات اللامعة، مع تنسيق مدروس مع بقية عناصر المكان.",
-    pair: [p4.url, p3.url] as [string, string],
+    pair: [p4.url, photos[5]!] as [string, string],
   },
   {
     title: "دهانات الأسقف واللمسات النهائية",
     desc: "دهانات الأسقف والكرانيش والنعلات بلمسات نهائية دقيقة، مع معالجة الوصلات والزوايا لتظهر الحواف حادة والنظافة واضحة في كل ركن.",
-    pair: [p5.url, p6.url] as [string, string],
+    pair: [p5.url, photos[2]!] as [string, string],
+  },
+];
+
+// قسم "خدماتنا في الدهانات والديكور": بطاقتان، كل بطاقة صورتان تتبدلان
+export const decorWorks = [
+  {
+    title: "وحدات التلفزيون والفاصل الخشبي",
+    desc: "تنفيذ وحدات تلفزيون وفاصل خشبي بمقاسات مخصصة للمكان، مع أرفف مفتوحة وإضاءة مخفية وتوزيع عملي للمساحة.",
+    pair: [d1.url, d3.url] as [string, string],
+  },
+  {
+    title: "البانوهات وتكسية المداخل",
+    desc: "بانوهات وإطارات جدارية وتكسية خشبية للمداخل والصالات، مع تشطيب دقيق للحواف والأسقف ليظهر العمل نظيفًا ومتكاملًا.",
+    pair: [d2.url, d4.url] as [string, string],
   },
 ];
 
