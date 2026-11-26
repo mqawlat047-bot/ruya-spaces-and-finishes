@@ -1,34 +1,35 @@
-// لاستبدال الصور: غيّر رابط الصورة (src) بصورة العميل الحقيقية، أو أضف عنصرًا جديدًا إلى القائمة.
-export const img = (id: string, w = 1200) =>
-  `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&q=75&w=${w}`;
+// صور أعمال العميل الحقيقية (مرفوعة على CDN). لإضافة صورة: ارفعها وأضف مؤشرها هنا.
+import a from "@/assets/work/decor_w411.jpg.asset.json";
+import b from "@/assets/work/decor_w412.jpg.asset.json";
+import c from "@/assets/work/decor_w416.jpg.asset.json";
+import d from "@/assets/work/decor_w417.jpg.asset.json";
+import e from "@/assets/work/decor_w418.jpg.asset.json";
+import f from "@/assets/work/decor_w422.jpg.asset.json";
+import g from "@/assets/work/decor_w426.jpg.asset.json";
+import h from "@/assets/work/decor_w428.jpg.asset.json";
+import i from "@/assets/work/decor_w432.jpg.asset.json";
+import j from "@/assets/work/decor_w437.jpg.asset.json";
+
+export const photos = [a, b, c, d, e, f, g, h, i, j].map((x) => x.url);
+const p = (x: number, y: number): [string, string] => [photos[x]!, photos[y]!];
 
 export const PHONE = "0538462349";
 export const WHATSAPP = "https://wa.me/966538462349";
 export const TEL = "tel:+966538462349";
-export const HERO_IMAGE = img("1618221195710-dd6b41faaea6", 1920);
+export const HERO_PAIR = p(0, 5);
+export const ABOUT_PAIR = p(3, 8);
 
 export const services = [
-  { title: "الديكورات الداخلية والخارجية", desc: "تصاميم متناغمة تمنح المكان هوية فريدة، من الصالات والمجالس إلى الواجهات الخارجية بلمسات راقية.", src: img("1600210492486-724fe5c67fb0", 800) },
-  { title: "الدهانات الحديثة والديكورية", desc: "دهانات عالية الجودة وتأثيرات ديكورية مميزة بألوان مدروسة وتشطيب ناعم يدوم طويلًا.", src: img("1562259949-e8e7689d7828", 800) },
-  { title: "تشطيب الشقق والفلل", desc: "تشطيب متكامل من الأساس حتى التسليم، بجودة عالية والتزام بالمواعيد والمواصفات.", src: img("1600585154340-be6161a56a0c", 800) },
-  { title: "ترميم وصيانة المباني", desc: "معالجة التشققات والرطوبة وإعادة الحيوية للمباني القديمة بأساليب فنية آمنة.", src: img("1504307651254-35680f356dfd", 800) },
-  { title: "تصميم وتنفيذ الجدران والديكورات العصرية", desc: "جدران ثلاثية الأبعاد، بديل الخشب والرخام، وتجاليد عصرية تضيف عمقًا وفخامة.", src: img("1615873968403-89e068629265", 800) },
-  { title: "تجديد وتطوير المساحات السكنية والتجارية", desc: "نعيد تخطيط المساحات وتحديثها لتصبح أكثر عملية وجمالًا للمنازل والمكاتب والمحلات.", src: img("1497366216548-37526070297c", 800) },
+  { title: "الديكورات الداخلية والخارجية", desc: "تصاميم متناغمة تمنح المكان هوية فريدة، من الصالات والمجالس إلى الواجهات الخارجية بلمسات راقية.", pair: p(1, 6) },
+  { title: "الدهانات الحديثة والديكورية", desc: "دهانات عالية الجودة وتأثيرات ديكورية مميزة بألوان مدروسة وتشطيب ناعم يدوم طويلًا.", pair: p(2, 7) },
+  { title: "تشطيب الشقق والفلل", desc: "تشطيب متكامل من الأساس حتى التسليم، بجودة عالية والتزام بالمواعيد والمواصفات.", pair: p(3, 9) },
+  { title: "ترميم وصيانة المباني", desc: "معالجة التشققات والرطوبة وإعادة الحيوية للمباني القديمة بأساليب فنية آمنة.", pair: p(4, 0) },
+  { title: "تصميم وتنفيذ الجدران والديكورات العصرية", desc: "جدران ثلاثية الأبعاد، بديل الخشب والرخام، وتجاليد عصرية تضيف عمقًا وفخامة.", pair: p(5, 8) },
+  { title: "تجديد وتطوير المساحات السكنية والتجارية", desc: "نعيد تخطيط المساحات وتحديثها لتصبح أكثر عملية وجمالًا للمنازل والمكاتب والمحلات.", pair: p(6, 2) },
 ];
 
-export type Category = "ديكورات" | "دهانات" | "تشطيبات" | "ترميم";
-export const categories: Category[] = ["ديكورات", "دهانات", "تشطيبات", "ترميم"];
-
-export const gallery: { src: string; title: string; category: Category }[] = [
-  { src: img("1586023492125-27b2c045efd7"), title: "صالة معيشة عصرية", category: "ديكورات" },
-  { src: img("1600607687939-ce8a6c25118c"), title: "ديكور مجلس فاخر", category: "ديكورات" },
-  { src: img("1589939705384-5185137a7f0f"), title: "دهانات جدارية", category: "دهانات" },
-  { src: img("1513694203232-719a280e022f"), title: "ألوان هادئة لغرفة جلوس", category: "دهانات" },
-  { src: img("1600566753190-17f0baa2a6c3"), title: "تشطيب مطبخ فيلا", category: "تشطيبات" },
-  { src: img("1600573472550-8090b5e0745e"), title: "تشطيب شقة سكنية", category: "تشطيبات" },
-  { src: img("1503387762-592deb58ef4e"), title: "ترميم واجهة مبنى", category: "ترميم" },
-  { src: img("1504307651254-35680f356dfd"), title: "صيانة وإعادة تأهيل", category: "ترميم" },
-];
+// معرض "من أعمالنا": كل بطاقة تعرض صورتين تتبدلان
+export const gallery = [p(0, 1), p(2, 3), p(4, 5), p(6, 7), p(8, 9)];
 
 export const reasons = [
   "الاهتمام بجودة التنفيذ",
