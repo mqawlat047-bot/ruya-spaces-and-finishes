@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { Phone, MessageCircle, Menu, X, CheckCircle2, Sparkles } from "lucide-react";
-import { ABOUT_PAIR, HERO_PAIR, PHONE, TEL, WHATSAPP, gallery, reasons, services } from "@/data/site";
+import { ABOUT_PAIR, HERO_PAIR, PHONE, TEL, WHATSAPP, gallery, paints, reasons, services } from "@/data/site";
 import { Crossfade } from "@/components/Crossfade";
 
 const TITLE = "الرؤية للديكورات والدهانات والتشطيب | ديكور ودهانات وتشطيب وترميم";
@@ -25,7 +25,7 @@ export const Route = createFileRoute("/")({
 
 const nav = [
   ["الرئيسية", "#home"], ["خدماتنا", "#services"], ["من نحن", "#about"],
-  ["معرض الأعمال", "#gallery"], ["لماذا نحن", "#why"], ["تواصل معنا", "#contact"],
+  ["معرض الأعمال", "#gallery"], ["الدهانات", "#paints"], ["لماذا نحن", "#why"], ["تواصل معنا", "#contact"],
 ] as const;
 
 const quoteLink = `${WHATSAPP}?text=${encodeURIComponent("السلام عليكم، أرغب في طلب عرض سعر من الرؤية للديكورات والدهانات والتشطيب")}`;
@@ -154,6 +154,23 @@ function Index() {
               </figure>
             </div>
           )}
+        </section>
+
+        <section id="paints" className="py-20 md:py-28">
+          <div className="container mx-auto px-4">
+            <Heading kicker="تشطيبات عصرية" title="الدهانات" />
+            <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+              {paints.map((s, i) => (
+                <article key={s.title} className="reveal group overflow-hidden rounded-xl bg-card shadow-elegant">
+                  <Crossfade pair={s.pair} alt={s.title} className="aspect-[3/4]" offset={i * 700} />
+                  <div className="border-t-2 border-gold p-6">
+                    <h3 className="text-xl font-bold text-primary">{s.title}</h3>
+                    <p className="mt-2 leading-relaxed text-muted-foreground">{s.desc}</p>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </div>
         </section>
 
         <section id="why" className="bg-secondary py-20 md:py-28">

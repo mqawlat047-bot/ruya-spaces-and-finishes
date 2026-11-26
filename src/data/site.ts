@@ -9,6 +9,13 @@ import g from "@/assets/work/decor_w426.jpg.asset.json";
 import h from "@/assets/work/decor_w428.jpg.asset.json";
 import i from "@/assets/work/decor_w432.jpg.asset.json";
 import j from "@/assets/work/decor_w437.jpg.asset.json";
+// صور الدهانات الحقيقية
+import p1 from "@/assets/paint/paint_walls_offwhite.jpg.asset.json";
+import p2 from "@/assets/paint/paint_hall_cream.jpg.asset.json";
+import p3 from "@/assets/paint/paint_room_taupe.jpg.asset.json";
+import p4 from "@/assets/paint/paint_wall_caramel.jpg.asset.json";
+import p5 from "@/assets/paint/paint_lounge_bone.jpg.asset.json";
+import p6 from "@/assets/paint/paint_panel_cream.jpg.asset.json";
 
 export const photos = [a, b, c, d, e, f, g, h, i, j].map((x) => x.url);
 const p = (x: number, y: number): [string, string] => [photos[x]!, photos[y]!];
@@ -30,6 +37,25 @@ export const services = [
 
 // معرض "من أعمالنا": كل بطاقة تعرض صورتين تتبدلان
 export const gallery = [p(0, 1), p(2, 3), p(4, 5), p(6, 7), p(8, 9)];
+
+// قسم "الدهانات": 3 بطاقات، كل بطاقة صورتين تتبدلان
+export const paints = [
+  {
+    title: "دهانات الجدران الداخلية",
+    desc: "دهانات عالية الجودة للجدران الداخلية بألوان هادئة وتشطيب ناعم وموحد، مع تجهيز دقيق للسطح قبل الدهان ليظهر النتيجة نظيفة وتبقى طويلة.",
+    pair: [p1.url, p2.url] as [string, string],
+  },
+  {
+    title: "الدهانات الديكورية والألوان المميزة",
+    desc: "ألوان ديكورية وتأثيرات خاصة تمنح الجدار شخصية واضحة، من الدرجات الترابية الدافئة إلى اللمسات اللامعة، مع تنسيق مدروس مع بقية عناصر المكان.",
+    pair: [p4.url, p3.url] as [string, string],
+  },
+  {
+    title: "دهانات الأسقف واللمسات النهائية",
+    desc: "دهانات الأسقف والكرانيش والنعلات بلمسات نهائية دقيقة، مع معالجة الوصلات والزوايا لتظهر الحواف حادة والنظافة واضحة في كل ركن.",
+    pair: [p5.url, p6.url] as [string, string],
+  },
+];
 
 export const reasons = [
   "الاهتمام بجودة التنفيذ",
