@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Manage SEO with TanStack route `head()` and the root HTML shell, not Helmet or an index.html entry, so metadata is available in SSR without duplicate head managers.
+- Derive `/sitemap.xml` from explicit `staticData.sitemap` decisions using the versioned helper; exclude hash sections and omit lastmod without authoritative page-specific content timestamps to avoid duplicate URLs and misleading freshness.

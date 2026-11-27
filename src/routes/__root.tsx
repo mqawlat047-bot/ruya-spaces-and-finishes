@@ -74,19 +74,16 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
 }
 
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
+  staticData: { sitemap: false },
   head: () => ({
-    // Replace these placeholders with the app's name and description when first building the app.
-    // Each content route, / included, must still set its own head(). Never add og:image or
-    // twitter:image here: every page without its own would inherit the root's preview image.
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "الرؤية للديكورات والدهانات والتشطيب" },
-      { name: "description", content: "ديكورات ودهانات وتشطيب وترميم باحترافية." },
-      { property: "og:title", content: "الرؤية للديكورات والدهانات والتشطيب" },
-      { property: "og:description", content: "ديكورات ودهانات وتشطيب وترميم باحترافية." },
+      { property: "og:site_name", content: "الرؤية للديكورات والدهانات والتشطيب" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      // تحقق Google Search Console: أضف هنا القيمة الحقيقية من حسابك ثم انشر الموقع.
+      // { name: "google-site-verification", content: "ضع رمز التحقق الحقيقي هنا" },
     ],
     links: [
       {

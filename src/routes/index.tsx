@@ -4,21 +4,66 @@ import { Phone, MessageCircle, Menu, X, CheckCircle2, Sparkles } from "lucide-re
 import { ABOUT_PAIR, HERO_PAIR, PHONE, TEL, WHATSAPP, decorWorks, foam, gallery, paints, reasons, services } from "@/data/site";
 import { Crossfade } from "@/components/Crossfade";
 
-const TITLE = "الرؤية للديكورات والدهانات والتشطيب | ديكور ودهانات وتشطيب وترميم";
-const DESC = "شركة الرؤية للديكورات والدهانات والتشطيب: ديكورات داخلية وخارجية، دهانات حديثة، تشطيب شقق وفلل، ترميم وصيانة. اطلب عرض سعر الآن.";
+const TITLE = "الرؤية للديكورات والدهانات والتشطيب | خدمات ترميم وتصميم داخلي احترافية";
+const DESC = "الرؤية للديكورات والدهانات والتشطيب بالدمام: ديكورات عصرية، دهانات داخلية وخارجية، تشطيب منازل وفلل، ترميم مباني وتصميم داخلي بإتقان. تواصل لطلب عرض أسعار.";
+const SITE_URL = "https://ruya-spaces-and-finishes.lovable.app/";
+const BUSINESS_SCHEMA = {
+  "@context": "https://schema.org",
+  "@type": "HomeAndConstructionBusiness",
+  "@id": `${SITE_URL}#business`,
+  name: "الرؤية للديكورات والدهانات والتشطيب",
+  url: SITE_URL,
+  description: DESC,
+  telephone: "+966538462349",
+  address: {
+    "@type": "PostalAddress",
+    addressLocality: "الدمام",
+    addressRegion: "المنطقة الشرقية",
+    addressCountry: "SA",
+  },
+  areaServed: [
+    { "@type": "City", name: "الدمام" },
+    { "@type": "AdministrativeArea", name: "المنطقة الشرقية" },
+  ],
+  contactPoint: {
+    "@type": "ContactPoint",
+    telephone: "+966538462349",
+    contactType: "خدمة العملاء",
+    availableLanguage: "ar",
+    url: WHATSAPP,
+  },
+  hasOfferCatalog: {
+    "@type": "OfferCatalog",
+    name: "خدمات الديكورات والدهانات والتشطيب والترميم",
+    itemListElement: [...services, foam].map((service) => ({
+      "@type": "Offer",
+      itemOffered: { "@type": "Service", name: service.title, description: service.desc },
+    })),
+  },
+};
 
 export const Route = createFileRoute("/")({
+  staticData: { sitemap: true },
   head: () => ({
     meta: [
       { title: TITLE },
       { name: "description", content: DESC },
-      { name: "keywords", content: "ديكورات, دهانات, تشطيب, ترميم, تشطيب فلل, ديكور داخلي, السعودية" },
+      { name: "robots", content: "index, follow, max-image-preview:large" },
       { property: "og:title", content: TITLE },
       { property: "og:description", content: DESC },
       { property: "og:type", content: "website" },
+      { property: "og:url", content: SITE_URL },
+      { property: "og:locale", content: "ar_SA" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: TITLE },
+      { name: "twitter:description", content: DESC },
     ],
-    links: [{ rel: "preload", as: "image", href: HERO_PAIR[0] }],
+    // Asset pointers resolve to relative URLs; hosting supplies the social preview image.
+    links: [
+      { rel: "canonical", href: SITE_URL },
+      { rel: "preload", as: "image", href: HERO_PAIR[0] },
+    ],
+    scripts: [{ type: "application/ld+json", children: JSON.stringify(BUSINESS_SCHEMA) }],
   }),
   component: Index,
 });
@@ -92,7 +137,7 @@ function Index() {
               <span className="inline-flex items-center gap-2 rounded-full border border-gold/50 px-4 py-1.5 text-sm text-gold"><Sparkles className="h-4 w-4" />ديكورات • دهانات • تشطيب • ترميم</span>
               <h1 className="mt-6 text-4xl font-bold leading-tight md:text-6xl">الرؤية للديكورات <span className="text-gold">والدهانات والتشطيب</span></h1>
               <p className="mt-5 text-xl font-medium md:text-2xl">نحوّل المساحات إلى تحف فنية بلمسات عصرية وإتقان في التنفيذ.</p>
-              <p className="mt-4 leading-relaxed text-forest-foreground/80">نقدم خدمات الديكورات والدهانات والتشطيبات والترميم بأفكار عصرية وتنفيذ احترافي، ونهتم بأدق التفاصيل لنمنح منزلك أو منشأتك مظهرًا أنيقًا وجودة تدوم.</p>
+              <p className="mt-4 leading-relaxed text-forest-foreground/80">نقدم في الدمام والمنطقة الشرقية خدمات الديكورات، والدهانات الداخلية والخارجية، وتشطيب المنازل والفلل وترميم المباني بأفكار عصرية وتنفيذ احترافي، ونهتم بأدق التفاصيل لنمنح منزلك أو منشأتك مظهرًا أنيقًا وجودة تدوم.</p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <GoldBtn href={quoteLink} external>اطلب عرض سعر</GoldBtn>
                 <a href="#gallery" className="inline-flex items-center rounded-md border border-forest-foreground/40 px-7 py-3.5 font-bold transition hover:border-gold hover:text-gold">شاهد أعمالنا</a>
@@ -105,11 +150,11 @@ function Index() {
 
         <section id="services" className="py-20 md:py-28">
           <div className="container mx-auto px-4">
-            <Heading kicker="خدماتنا" title="حلول متكاملة لكل مساحة" />
+            <Heading kicker="خدماتنا" title="خدمات الديكورات والدهانات والتشطيب" />
             <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
               {services.map((s, i) => (
                 <article key={s.title} className="reveal group overflow-hidden rounded-xl bg-card shadow-elegant">
-                  <Crossfade pair={s.pair} alt={s.title} className="aspect-[4/5]" offset={i * 700} />
+                  <Crossfade pair={s.pair} alt={`${s.title} من أعمال الرؤية للديكورات والتشطيب`} className="aspect-[4/5]" offset={i * 700} />
                   <div className="border-t-2 border-gold p-6">
                     <h3 className="text-xl font-bold text-primary">{s.title}</h3>
                     <p className="mt-2 leading-relaxed text-muted-foreground">{s.desc}</p>
@@ -141,7 +186,7 @@ function Index() {
             <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-5">
               {gallery.map((pair, i) => (
                 <button key={pair[0]} onClick={() => setLightbox(pair[0])} aria-label="تكبير الصورة" className="reveal block overflow-hidden rounded-xl shadow-elegant">
-                  <Crossfade pair={pair} alt="من أعمالنا في تصاميم الديكورات" className="aspect-[3/4]" offset={i * 900} />
+                  <Crossfade pair={pair} alt={`أعمال الديكورات الداخلية وتكسية الجدران من الرؤية — المجموعة ${i + 1}`} className="aspect-[3/4]" offset={i * 900} />
                 </button>
               ))}
             </div>
@@ -162,7 +207,7 @@ function Index() {
             <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
               {paints.map((s, i) => (
                 <article key={s.title} className="reveal group overflow-hidden rounded-xl bg-card shadow-elegant">
-                  <Crossfade pair={s.pair} alt={s.title} className="aspect-[3/4]" offset={i * 700} />
+                  <Crossfade pair={s.pair} alt={`${s.title} للجدران والأسقف من أعمال الرؤية`} className="aspect-[3/4]" offset={i * 700} />
                   <div className="border-t-2 border-gold p-6">
                     <h3 className="text-xl font-bold text-primary">{s.title}</h3>
                     <p className="mt-2 leading-relaxed text-muted-foreground">{s.desc}</p>
@@ -179,7 +224,7 @@ function Index() {
             <div className="grid gap-6 sm:grid-cols-2">
               {decorWorks.map((s, i) => (
                 <article key={s.title} className="reveal group overflow-hidden rounded-xl bg-card shadow-elegant">
-                  <Crossfade pair={s.pair} alt={s.title} className="aspect-[3/4]" offset={i * 700} />
+                  <Crossfade pair={s.pair} alt={`${s.title} بتشطيبات وإضاءة ديكورية من أعمال الرؤية`} className="aspect-[3/4]" offset={i * 700} />
                   <div className="border-t-2 border-gold p-6">
                     <h3 className="text-xl font-bold text-primary">{s.title}</h3>
                     <p className="mt-2 leading-relaxed text-muted-foreground">{s.desc}</p>
