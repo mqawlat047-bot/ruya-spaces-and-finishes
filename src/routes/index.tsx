@@ -4,8 +4,8 @@ import { Phone, MessageCircle, Menu, X, CheckCircle2, Sparkles } from "lucide-re
 import { ABOUT_PAIR, HERO_PAIR, PHONE, TEL, WHATSAPP, decorWorks, foam, gallery, paints, reasons, services } from "@/data/site";
 import { Crossfade } from "@/components/Crossfade";
 
-const TITLE = "الرؤية للديكورات والدهانات والتشطيب | خدمات ترميم وتصميم داخلي احترافية";
-const DESC = "الرؤية للديكورات والدهانات والتشطيب بالدمام: ديكورات عصرية، دهانات داخلية وخارجية، تشطيب منازل وفلل، ترميم مباني وتصميم داخلي بإتقان. تواصل لطلب عرض أسعار.";
+const TITLE = "الرؤية للديكورات والدهانات والتشطيب في الرياض | فوم جداري وبديل الخشب";
+const DESC = "مؤسسة الرؤية للديكورات والدهانات والتشطيب والترميم في الرياض. تنفيذ دهانات داخلية، فوم جداري، بديل الخشب والرخام، وتشطيب فلل وشقق. للتواصل: 0538462349";
 const SITE_URL = "https://ruya-spaces-and-finishes.lovable.app/";
 const BUSINESS_SCHEMA = {
   "@context": "https://schema.org",
@@ -17,13 +17,12 @@ const BUSINESS_SCHEMA = {
   telephone: "+966538462349",
   address: {
     "@type": "PostalAddress",
-    addressLocality: "الدمام",
-    addressRegion: "المنطقة الشرقية",
+    addressLocality: "الرياض",
+    addressRegion: "منطقة الرياض",
     addressCountry: "SA",
   },
   areaServed: [
-    { "@type": "City", name: "الدمام" },
-    { "@type": "AdministrativeArea", name: "المنطقة الشرقية" },
+    { "@type": "City", name: "الرياض" },
   ],
   contactPoint: {
     "@type": "ContactPoint",
@@ -135,9 +134,9 @@ function Index() {
             <div className="grid items-center gap-10 lg:grid-cols-[1fr_420px]">
             <div className="max-w-2xl animate-fade-up">
               <span className="inline-flex items-center gap-2 rounded-full border border-gold/50 px-4 py-1.5 text-sm text-gold"><Sparkles className="h-4 w-4" />ديكورات • دهانات • تشطيب • ترميم</span>
-              <h1 className="mt-6 text-4xl font-bold leading-tight md:text-6xl">الرؤية للديكورات <span className="text-gold">والدهانات والتشطيب</span></h1>
+              <h1 className="mt-6 text-4xl font-bold leading-tight md:text-6xl">الرؤية للديكورات <span className="text-gold">والدهانات والتشطيب في الرياض</span></h1>
               <p className="mt-5 text-xl font-medium md:text-2xl">نحوّل المساحات إلى تحف فنية بلمسات عصرية وإتقان في التنفيذ.</p>
-              <p className="mt-4 leading-relaxed text-forest-foreground/80">نقدم في الدمام والمنطقة الشرقية خدمات الديكورات، والدهانات الداخلية والخارجية، وتشطيب المنازل والفلل وترميم المباني بأفكار عصرية وتنفيذ احترافي، ونهتم بأدق التفاصيل لنمنح منزلك أو منشأتك مظهرًا أنيقًا وجودة تدوم.</p>
+              <p className="mt-4 leading-relaxed text-forest-foreground/80">نقدم في الرياض خدمات الديكورات، والدهانات الداخلية والخارجية، وتشطيب المنازل والفلل وترميم المباني بأفكار عصرية وتنفيذ احترافي، ونهتم بأدق التفاصيل لنمنح منزلك أو منشأتك مظهرًا أنيقًا وجودة تدوم.</p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <GoldBtn href={quoteLink} external>اطلب عرض سعر</GoldBtn>
                 <a href="#gallery" className="inline-flex items-center rounded-md border border-forest-foreground/40 px-7 py-3.5 font-bold transition hover:border-gold hover:text-gold">شاهد أعمالنا</a>
@@ -150,7 +149,7 @@ function Index() {
 
         <section id="services" className="py-20 md:py-28">
           <div className="container mx-auto px-4">
-            <Heading kicker="خدماتنا" title="خدمات الديكورات والدهانات والتشطيب" />
+            <Heading kicker="خدماتنا" title="خدمات الديكورات والدهانات والتشطيب في الرياض" />
             <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
               {services.map((s, i) => (
                 <article key={s.title} className="reveal group overflow-hidden rounded-xl bg-card shadow-elegant">
@@ -174,7 +173,7 @@ function Index() {
             <div className="reveal">
               <span className="text-sm font-bold text-gold">من نحن</span>
               <h2 className="mt-2 text-3xl font-bold md:text-4xl">شريكك في صناعة المكان الأجمل</h2>
-              <p className="mt-6 text-lg leading-loose text-forest-foreground/85">الرؤية للديكورات والدهانات والتشطيب، نعمل على تقديم حلول متكاملة في عالم الديكور والتشطيب، مع الاهتمام بالجودة والدقة والجمال في كل مشروع.</p>
+              <p className="mt-6 text-lg leading-loose text-forest-foreground/85">الرؤية للديكورات والدهانات والتشطيب في الرياض، نعمل على تقديم حلول متكاملة في عالم الديكور والتشطيب، مع الاهتمام بالجودة والدقة والجمال في كل مشروع.</p>
               <div className="mt-8"><GoldBtn href="#contact">تواصل معنا</GoldBtn></div>
             </div>
           </div>

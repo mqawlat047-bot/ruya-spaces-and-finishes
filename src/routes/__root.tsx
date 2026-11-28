@@ -82,8 +82,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { property: "og:site_name", content: "الرؤية للديكورات والدهانات والتشطيب" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      // تحقق Google Search Console: أضف هنا القيمة الحقيقية من حسابك ثم انشر الموقع.
-      // { name: "google-site-verification", content: "ضع رمز التحقق الحقيقي هنا" },
+      { name: "google-site-verification", content: "YYZ1QntUobyXB-deZHL6ygndpWfLOONQ10dzwAjnafE" },
     ],
     links: [
       {
