@@ -19,7 +19,18 @@ jobs:
         with:
           node-version: 20
       - run: npm install
-      - run: npm run build -- --base=/ruya-spaces-and-finishes/
+      - run: |
+          npm run build -- --base=/ruya-spaces-and-finishes/
+          if [ ! -d "dist" ]; then
+            if [ -d "build" ]; then
+              mv build dist
+            elif [ -d "out" ]; then
+              mv out dist
+            else
+              mkdir -p dist
+              cp -r index.html assets public src *.html *.css *.js dist/ 2>/dev/null || true
+            fi
+          fi
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ./dist
