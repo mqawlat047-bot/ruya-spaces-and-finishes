@@ -1,14 +1,154 @@
-# Welcome to your Lovable project
+# Ruya Spaces And Finishes
+
+أنشئ موقعًا إلكترونيًا احترافيًا وفخمًا لشركة الرؤية للديكورات والدهانات والتشطيب، بتصميم عصري يليق بشركة مقاولات وديكورات محترفة.
+
+
+
+الهوية البصرية:
+
+
+
+- الأخضر الداكن والذهبي والأبيض.
+
+- تصميم فاخر وأنيق ومنظم.
+
+- واجهة عربية بالكامل RTL.
+
+- متوافق مع الهواتف والأجهزة اللوحية والكمبيوتر.
+
+- صور كبيرة وواضحة بجودة عالية.
+
+- حركات انتقال ناعمة دون مبالغة.
+
+
+
+القسم الرئيسي:
+
+العنوان:
+
+الرؤية للديكورات والدهانات والتشطيب
+
+
+
+الشعار التسويقي:
+
+نحوّل المساحات إلى تحف فنية بلمسات عصرية وإتقان في التنفيذ.
+
+
+
+الوصف:
+
+نقدم خدمات الديكورات والدهانات والتشطيبات والترميم بأفكار عصرية وتنفيذ احترافي، ونهتم بأدق التفاصيل لنمنح منزلك أو منشأتك مظهرًا أنيقًا وجودة تدوم.
+
+
+
+أضف زرًا بارزًا: اطلب عرض سعر.
+
+
+
+قسم خدماتنا:
+
+
+
+1. الديكورات الداخلية والخارجية.
+
+2. الدهانات الحديثة والديكورية.
+
+3. تشطيب الشقق والفلل.
+
+4. ترميم وصيانة المباني.
+
+5. تصميم وتنفيذ الجدران والديكورات العصرية.
+
+6. تجديد وتطوير المساحات السكنية والتجارية.
+
+
+
+خصص لكل خدمة صورة احترافية ووصفًا جذابًا.
+
+
+
+قسم من نحن:
+
+الرؤية للديكورات والدهانات والتشطيب، نعمل على تقديم حلول متكاملة في عالم الديكور والتشطيب، مع الاهتمام بالجودة والدقة والجمال في كل مشروع.
+
+
+
+قسم معرض الأعمال:
+
+أنشئ معرضًا أنيقًا لصور المشاريع، مع إمكانية إضافة الصور واستبدالها بسهولة، وتصنيفها حسب الديكورات والدهانات والتشطيبات والترميم.
+
+
+
+قسم لماذا تختارنا؟
+
+
+
+- الاهتمام بجودة التنفيذ.
+
+- الدقة في التفاصيل.
+
+- تصاميم عصرية وأنيقة.
+
+- الالتزام بمتطلبات العميل.
+
+- حلول تناسب مختلف المساحات.
+
+
+
+قسم التواصل:
+
+رقم الهاتف والواتساب: 0538462349
+
+
+
+أنشئ زر واتساب مباشر بالرابط:
+
+https://wa.me/966538462349
+
+
+
+وأضف زر اتصال مباشر بالرقم.
+
+
+
+الفوتر:
+
+الرؤية للديكورات والدهانات والتشطيب.
+
+جميع الحقوق محفوظة.
+
+
+
+متطلبات مهمة:
+
+
+
+- اجعل الموقع مكتملًا وليس مجرد نموذج أولي.
+
+- أضف عناوين ووصفًا مناسبًا لمحركات البحث SEO.
+
+- اهتم بسرعة تحميل الموقع.
+
+- اجعل جميع الأزرار والروابط تعمل.
+
+- أضف صورًا تجريبية احترافية قابلة للاستبدال بصور العميل الحقيقية.
+
+- لا تستخدم نصوصًا وهمية أو صفحات فارغة.
+
+- جهز الموقع للنشر برابط عام مستقل.
 
 This project was built with [Lovable](https://lovable.dev).
 
+**Live app**: https://ruya-spaces-and-finishes.lovable.app
+
 ## Build with Lovable
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+Continue developing this project in the [Lovable editor](https://lovable.dev/projects/2b228bdf-6f14-472c-ac0f-f61129025446).
 
 - **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+- **Stay in sync**: every change made in Lovable is committed straight to this repository.
+- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
 
 ## Development
 
@@ -20,10 +160,3 @@ cd <repository-name>
 npm i
 npm run dev
 ```
-
-## Built with
-
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
